@@ -1,0 +1,9 @@
+# Never commit game or original-mod binaries
+*.dll
+*.dll.bak
+*.cert
+Managed/
+core/
+FRAUDULENCE/
+FRAUDULENCE.angry
+decompiled_*/

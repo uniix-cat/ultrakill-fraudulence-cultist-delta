@@ -1,0 +1,6 @@
+16b831d1bb2f032efd8bd1dd8e24441af596c48eb548f092cbe392349fdf510e  Waffle.Fraudulence-v1.0.0-beta.1.xdelta
+2bf724da43fcaafa04ff0447bd1bf0928abbcbb2c5981d4fd0fc4db5a1215b82  apply.sh
+ec2ee0206426fe84c6c8e53219c1c606fdffc6bd0934b1c3a8c53e0c6a0d24ae  apply.bat
+38aebfe0fd8c0372319662eb7dcd0506df754b6d5d608264f45193073eb3b45f  README.txt
+6345a83e9c245215eaab9840daa622db5cdbd400043bb0fdeb2a77ac69699444  Waffle.Fraudulence.dll (required base)
+88797b32b17a526b23b00efce968e2a50d6be52ac5a996c8044e0955d25dbff1  Waffle.Fraudulence.dll (expected patched output)
