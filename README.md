@@ -31,8 +31,7 @@ Requires `xdelta3` 3.x and your original `Waffle.Fraudulence.dll`.
 bash apply.sh Waffle.Fraudulence.dll Waffle.Fraudulence.patched.dll
 # or manually:
 xdelta3 -d -f -s Waffle.Fraudulence.dll Waffle.Fraudulence-v1.0.0-beta.1.xdelta Waffle.Fraudulence.patched.dll
-
----
+```
 
 **Windows:**
 Run apply.bat
